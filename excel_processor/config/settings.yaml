@@ -1,0 +1,13 @@
+# Stage 2 — Excel Processor settings
+# Every value here is overridable by env vars (EX_INPUT_DIR, EX_OUTPUT_DIR, ...)
+# and by op_kwargs passed to run_batch from an Airflow DAG.
+
+input_dir: ./input_excel
+output_dir: ./output_csv
+mappings_dir: ./excel_processor/mappings
+
+# Skip files modified within this many seconds — guards against partial uploads.
+ignore_recent_seconds: 5
+
+log_level: INFO
+log_file: ./logs/app.log
